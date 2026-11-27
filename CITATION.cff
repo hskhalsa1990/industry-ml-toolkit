@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Industry ML - toolkit, notebook and polyglot kernel"
+version: 3.1.0
+authors:
+  - name: "Harpreet Singh"
+license: MIT

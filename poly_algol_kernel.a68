@@ -1,0 +1,8 @@
+BEGIN
+  FOR i FROM 0 TO 20 DO
+    FOR j FROM 0 TO 20 DO
+      REAL x = (i - 10) * 0.3, y = (j - 10) * 0.3;
+      printf(($zd.d,",",zd.d,",",zd.4dl$, x, y, sin(sqrt(x*x + y*y))))
+    OD
+  OD
+END

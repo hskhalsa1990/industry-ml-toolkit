@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8"><title>HTML kernel</title>
+<!-- HTML is a markup language, so the maths is done by the inline <script>; HTML supplies the page, <pre> output and a <canvas>. -->
+<pre id="out"></pre><canvas id="c" width="420" height="300"></canvas>
+<script>
+  const rows = [], ctx = document.getElementById("c").getContext("2d");
+  for (let i = 0; i < 21; i++) for (let j = 0; j < 21; j++) {
+    const x = (i - 10) * 0.3, y = (j - 10) * 0.3, z = Math.sin(Math.hypot(x, y));
+    rows.push(`${x.toFixed(1)},${y.toFixed(1)},${z.toFixed(4)}`);
+    // isometric projection of the surface
+    const px = 210 + (i - j) * 9, py = 160 + (i + j) * 4 - z * 60;
+    ctx.fillStyle = `hsl(${200 + z * 80},70%,50%)`; ctx.fillRect(px, py, 4, 4);
+  }
+  document.getElementById("out").textContent = rows.join("\n");
+</script>

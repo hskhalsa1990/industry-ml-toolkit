@@ -1,0 +1,54 @@
+# NOTE: GitHub only runs workflows stored at .github/workflows/ci.yml.
+# This file sits at the repo root to keep the project flat; to enable CI create
+# .github/workflows/ci.yml in the GitHub web UI and paste this content.
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.11", "3.12"]
+    env:
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: mypy
+      - run: python industry_ml.py quality
+      - run: python -m unittest discover -s . -p 'test_*.py' -v
+      - run: python industry_ml.py train && cat models/model_card.json
+      - run: python industry_ml.py figures
+      - uses: actions/upload-artifact@v4
+        with:
+          name: figures-py${{ matrix.python }}
+          path: fig_*.png
+  polyglot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - run: sudo apt-get update && sudo apt-get install -y gcc g++ default-jdk-headless nodejs npm perl gawk bc texlive-latex-base texlive-pictures && sudo npm i -g typescript
+      - run: python polyglot_run_all.py | tee polyglot.log
+      - run: "! grep -q FAILED polyglot.log"
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t industry-ml . && docker run --rm industry-ml

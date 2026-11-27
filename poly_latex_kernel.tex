@@ -1,0 +1,16 @@
+\documentclass{article}
+\usepackage{pgf,pgffor}
+\newwrite\outfile
+\begin{document}
+\immediate\openout\outfile=kernel_out.csv
+\pgfmathsetmacro{\rad}{180/pi}
+\foreach \i in {0,...,20}{\foreach \j in {0,...,20}{%
+  \pgfmathsetmacro{\x}{(\i-10)*0.3}\pgfmathsetmacro{\y}{(\j-10)*0.3}
+  \pgfmathsetmacro{\z}{sin(sqrt(\x*\x+\y*\y)*\rad)}
+  \pgfmathprintnumberto[fixed,fixed zerofill,assume math mode,precision=1]{\x}{\xs}
+  \pgfmathprintnumberto[fixed,fixed zerofill,assume math mode,precision=1]{\y}{\ys}
+  \pgfmathprintnumberto[fixed,fixed zerofill,assume math mode,precision=4]{\z}{\zs}
+  \immediate\write\outfile{\xs,\ys,\zs}}}
+\immediate\closeout\outfile
+Kernel written to \texttt{kernel\_out.csv}.
+\end{document}

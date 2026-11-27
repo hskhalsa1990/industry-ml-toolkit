@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8"><title>CSS kernel</title>
+<!-- Modern CSS (Chrome 111+, Safari 15.4+, Firefox 108+) has sin() and hypot().
+     Each cell's height is computed by CSS itself: z = sin(hypot(x, y)). No JavaScript maths. -->
+<style>
+  :root { --s: 0.3; }
+  .grid { display: grid; grid-template-columns: repeat(21, 14px); gap: 2px; align-items: end; height: 260px; }
+  .grid i { --x: calc((var(--i) - 10) * var(--s)); --y: calc((var(--j) - 10) * var(--s));
+            --z: sin(hypot(var(--x), var(--y)) * 1rad);
+            height: calc(130px + var(--z) * 120px); background: hsl(calc(200 + var(--z) * 80) 70% 50%); }
+</style>
+<div class="grid" id="g"></div>
+<script>
+  // JS only creates the 441 cells and sets --i/--j (indices); CSS does the maths.
+  const g = document.getElementById("g");
+  for (let j = 0; j < 21; j++) for (let i = 0; i < 21; i++) { const e = document.createElement("i"); e.style.cssText = `--i:${i};--j:${j}`; g.append(e); }
+</script>

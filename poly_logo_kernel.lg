@@ -1,0 +1,9 @@
+to f1 :v output (round :v * 10) / 10 end
+to f4 :v output (round :v * 10000) / 10000 end
+for [i 0 20] [
+  for [j 0 20] [
+    make "x (:i - 10) * 0.3
+    make "y (:j - 10) * 0.3
+    print (word f1 :x "," f1 :y "," f4 (sin (radtodeg sqrt (:x * :x + :y * :y)))) 
+  ]
+]
