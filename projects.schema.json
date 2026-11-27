@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cleaned project record (output of `industry-ml parse`)",
+  "type": "object",
+  "required": ["industry", "subsection", "title", "url", "description", "domain", "is_github", "desc_words", "has_desc"],
+  "properties": {
+    "industry": { "type": "string", "minLength": 1 },
+    "subsection": { "type": "string" },
+    "title": { "type": "string", "minLength": 1 },
+    "url": { "type": "string", "pattern": "^https?://" },
+    "description": { "type": "string" },
+    "domain": { "type": "string" },
+    "is_github": { "type": "boolean" },
+    "desc_words": { "type": "integer", "minimum": 0 },
+    "has_desc": { "type": "boolean" }
+  },
+  "additionalProperties": false
+}

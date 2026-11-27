@@ -1,0 +1,18 @@
+:- module kernel.
+:- interface.
+:- import_module io.
+:- pred main(io::di, io::uo) is det.
+:- implementation.
+:- import_module int, float, math, list, string.
+
+main(!IO) :-
+    foldl(row, 0 `..` 20, !IO).
+
+:- pred row(int::in, io::di, io::uo) is det.
+row(I, !IO) :- foldl(cell(I), 0 `..` 20, !IO).
+
+:- pred cell(int::in, int::in, io::di, io::uo) is det.
+cell(I, J, !IO) :-
+    X = float(I - 10) * 0.3, Y = float(J - 10) * 0.3,
+    Z = math.sin(math.sqrt(X * X + Y * Y)),
+    io.format("%.1f,%.1f,%.4f\n", [f(X), f(Y), f(Z)], !IO).

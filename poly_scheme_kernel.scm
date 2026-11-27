@@ -1,0 +1,10 @@
+(import (scheme base) (scheme write) (scheme inexact))
+(define (fmt v d)
+  (let* ((p (expt 10 d)) (n (exact (round (* (abs v) p)))) (s (number->string (remainder n p))))
+    (string-append (if (and (< v 0) (> n 0)) "-" "") (number->string (quotient n p)) "."
+                   (make-string (- d (string-length s)) #\0) s)))
+(do ((i 0 (+ i 1))) ((= i 21))
+  (do ((j 0 (+ j 1))) ((= j 21))
+    (let ((x (* (- i 10) 0.3)) (y (* (- j 10) 0.3)))
+      (display (string-append (fmt x 1) "," (fmt y 1) "," (fmt (sin (sqrt (+ (* x x) (* y y)))) 4)))
+      (newline))))

@@ -1,0 +1,14 @@
+data kernel;
+  do i = 0 to 20;
+    do j = 0 to 20;
+      x = (i - 10) * 0.3; y = (j - 10) * 0.3;
+      z = sin(sqrt(x**2 + y**2));
+      output;
+    end;
+  end;
+  keep x y z;
+run;
+data _null_;
+  set kernel;
+  put x 4.1 +(-1) ',' y 4.1 +(-1) ',' z 6.4;
+run;

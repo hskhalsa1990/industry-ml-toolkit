@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "industry-ml"
+version = "3.1.0"
+description = "Parse, validate, model and visualise the industry machine-learning project list (with a 109-language polyglot kernel)."
+readme = "PROJECT.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Harpreet Singh" }]
+dependencies = [
+  "numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "scikit-learn>=1.3", "joblib>=1.3",
+  "matplotlib>=3.7", "seaborn>=0.13", "networkx>=3.0", "opencv-python>=4.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "mypy>=1.8", "pre-commit>=3.5", "pandas-stubs"]
+dl = ["torch", "tensorflow"]
+
+[project.scripts]
+industry-ml = "industry_ml:main"
+
+[tool.setuptools]
+py-modules = ["industry_ml", "iml_parser", "iml_quality", "iml_model"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501", "E701", "E702", "E731"]
+extend-exclude = ["poly_*", "polyout_*"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
+files = ["industry_ml.py", "iml_parser.py", "iml_quality.py", "iml_model.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_*.py"]

@@ -1,0 +1,11 @@
+%!PS  (gs -q -dNODISPLAY -dBATCH kernel.ps)
+/buf 32 string def
+/f1 { 10 mul round 10 div } def
+/p { buf cvs print } def
+0 1 20 { /i exch def
+  0 1 20 { /j exch def
+    /x i 10 sub 0.3 mul def  /y j 10 sub 0.3 mul def
+    x f1 p (,) print  y f1 p (,) print
+    x dup mul y dup mul add sqrt 57.29578 mul sin 10000 mul round 10000 div p (\n) print
+  } for
+} for

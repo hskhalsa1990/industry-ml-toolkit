@@ -1,0 +1,765 @@
+[
+ {
+  "slug": "abap",
+  "name": "ABAP",
+  "file": "kernel.abap",
+  "run": null,
+  "flat": "poly_abap_kernel.abap"
+ },
+ {
+  "slug": "actionscript",
+  "name": "ActionScript",
+  "file": "Kernel.as",
+  "run": null,
+  "flat": "poly_actionscript_Kernel.as"
+ },
+ {
+  "slug": "ada",
+  "name": "Ada",
+  "file": "kernel.adb",
+  "run": null,
+  "flat": "poly_ada_kernel.adb"
+ },
+ {
+  "slug": "algol",
+  "name": "ALGOL (Algol 68)",
+  "file": "kernel.a68",
+  "run": null,
+  "flat": "poly_algol_kernel.a68"
+ },
+ {
+  "slug": "apex",
+  "name": "Apex",
+  "file": "Kernel.cls",
+  "run": null,
+  "flat": "poly_apex_Kernel.cls"
+ },
+ {
+  "slug": "apl",
+  "name": "APL (Dyalog)",
+  "file": "kernel.apl",
+  "run": null,
+  "flat": "poly_apl_kernel.apl"
+ },
+ {
+  "slug": "applescript",
+  "name": "AppleScript",
+  "file": "kernel.applescript",
+  "run": null,
+  "flat": "poly_applescript_kernel.applescript"
+ },
+ {
+  "slug": "assembly",
+  "name": "Assembly (x86-64, GNU as + libm)",
+  "file": "kernel.s",
+  "run": "gcc {f} -o /tmp/k_asm -lm -no-pie && /tmp/k_asm",
+  "flat": "poly_assembly_kernel.s"
+ },
+ {
+  "slug": "autohotkey",
+  "name": "AutoHotkey v2",
+  "file": "kernel.ahk",
+  "run": null,
+  "flat": "poly_autohotkey_kernel.ahk"
+ },
+ {
+  "slug": "awk",
+  "name": "AWK",
+  "file": "kernel.awk",
+  "run": "awk -f {f}",
+  "flat": "poly_awk_kernel.awk"
+ },
+ {
+  "slug": "b",
+  "name": "B (fixed-point, integers only)",
+  "file": "kernel.b",
+  "run": null,
+  "flat": "poly_b_kernel.b"
+ },
+ {
+  "slug": "bash",
+  "name": "Bash (+ bc)",
+  "file": "kernel.sh",
+  "run": "bash {f}",
+  "flat": "poly_bash_kernel.sh"
+ },
+ {
+  "slug": "basic",
+  "name": "BASIC (QBasic / FreeBASIC)",
+  "file": "kernel.bas",
+  "run": null,
+  "flat": "poly_basic_kernel.bas"
+ },
+ {
+  "slug": "batchfile",
+  "name": "Batchfile (driver only)",
+  "file": "kernel.bat",
+  "run": null,
+  "flat": "poly_batchfile_kernel.bat"
+ },
+ {
+  "slug": "c",
+  "name": "C",
+  "file": "kernel.c",
+  "run": "gcc {f} -o /tmp/k_c -lm && /tmp/k_c",
+  "flat": "poly_c_kernel.c"
+ },
+ {
+  "slug": "csharp",
+  "name": "C#",
+  "file": "Kernel.cs",
+  "run": null,
+  "flat": "poly_csharp_Kernel.cs"
+ },
+ {
+  "slug": "cpp",
+  "name": "C++",
+  "file": "kernel.cpp",
+  "run": "g++ -std=c++17 {f} -o /tmp/k_cpp && /tmp/k_cpp",
+  "flat": "poly_cpp_kernel.cpp"
+ },
+ {
+  "slug": "chapel",
+  "name": "Chapel",
+  "file": "kernel.chpl",
+  "run": null,
+  "flat": "poly_chapel_kernel.chpl"
+ },
+ {
+  "slug": "clojure",
+  "name": "Clojure",
+  "file": "kernel.clj",
+  "run": null,
+  "flat": "poly_clojure_kernel.clj"
+ },
+ {
+  "slug": "cobol",
+  "name": "COBOL (GnuCOBOL)",
+  "file": "kernel.cob",
+  "run": null,
+  "flat": "poly_cobol_kernel.cob"
+ },
+ {
+  "slug": "coffeescript",
+  "name": "CoffeeScript",
+  "file": "kernel.coffee",
+  "run": null,
+  "flat": "poly_coffeescript_kernel.coffee"
+ },
+ {
+  "slug": "coldfusion",
+  "name": "ColdFusion (CFML)",
+  "file": "kernel.cfm",
+  "run": null,
+  "flat": "poly_coldfusion_kernel.cfm"
+ },
+ {
+  "slug": "commonlisp",
+  "name": "Common Lisp",
+  "file": "kernel.lisp",
+  "run": null,
+  "flat": "poly_commonlisp_kernel.lisp"
+ },
+ {
+  "slug": "crystal",
+  "name": "Crystal",
+  "file": "kernel.cr",
+  "run": null,
+  "flat": "poly_crystal_kernel.cr"
+ },
+ {
+  "slug": "css",
+  "name": "CSS (calc(), sin(), hypot())",
+  "file": "kernel.html",
+  "run": null,
+  "flat": "poly_css_kernel.html"
+ },
+ {
+  "slug": "cuda",
+  "name": "CUDA",
+  "file": "kernel.cu",
+  "run": null,
+  "flat": "poly_cuda_kernel.cu"
+ },
+ {
+  "slug": "d",
+  "name": "D",
+  "file": "kernel.d",
+  "run": null,
+  "flat": "poly_d_kernel.d"
+ },
+ {
+  "slug": "dart",
+  "name": "Dart",
+  "file": "kernel.dart",
+  "run": null,
+  "flat": "poly_dart_kernel.dart"
+ },
+ {
+  "slug": "delphi",
+  "name": "Delphi / Object Pascal",
+  "file": "Kernel.dpr",
+  "run": null,
+  "flat": "poly_delphi_Kernel.dpr"
+ },
+ {
+  "slug": "elixir",
+  "name": "Elixir",
+  "file": "kernel.exs",
+  "run": null,
+  "flat": "poly_elixir_kernel.exs"
+ },
+ {
+  "slug": "elm",
+  "name": "Elm",
+  "file": "Kernel.elm",
+  "run": null,
+  "flat": "poly_elm_Kernel.elm"
+ },
+ {
+  "slug": "emacslisp",
+  "name": "Emacs Lisp",
+  "file": "kernel.el",
+  "run": null,
+  "flat": "poly_emacslisp_kernel.el"
+ },
+ {
+  "slug": "erlang",
+  "name": "Erlang",
+  "file": "kernel.erl",
+  "run": null,
+  "flat": "poly_erlang_kernel.erl"
+ },
+ {
+  "slug": "fsharp",
+  "name": "F#",
+  "file": "kernel.fsx",
+  "run": null,
+  "flat": "poly_fsharp_kernel.fsx"
+ },
+ {
+  "slug": "factor",
+  "name": "Factor",
+  "file": "kernel.factor",
+  "run": null,
+  "flat": "poly_factor_kernel.factor"
+ },
+ {
+  "slug": "forth",
+  "name": "Forth (gforth)",
+  "file": "kernel.fs",
+  "run": null,
+  "flat": "poly_forth_kernel.fs"
+ },
+ {
+  "slug": "fortran",
+  "name": "Fortran",
+  "file": "kernel.f90",
+  "run": null,
+  "flat": "poly_fortran_kernel.f90"
+ },
+ {
+  "slug": "gdscript",
+  "name": "GDScript (Godot 4)",
+  "file": "kernel.gd",
+  "run": null,
+  "flat": "poly_gdscript_kernel.gd"
+ },
+ {
+  "slug": "go",
+  "name": "Go (Golang)",
+  "file": "kernel.go",
+  "run": null,
+  "flat": "poly_go_kernel.go"
+ },
+ {
+  "slug": "groovy",
+  "name": "Groovy",
+  "file": "kernel.groovy",
+  "run": null,
+  "flat": "poly_groovy_kernel.groovy"
+ },
+ {
+  "slug": "hack",
+  "name": "Hack (HHVM)",
+  "file": "kernel.hack",
+  "run": null,
+  "flat": "poly_hack_kernel.hack"
+ },
+ {
+  "slug": "haskell",
+  "name": "Haskell",
+  "file": "kernel.hs",
+  "run": null,
+  "flat": "poly_haskell_kernel.hs"
+ },
+ {
+  "slug": "haxe",
+  "name": "Haxe",
+  "file": "Kernel.hx",
+  "run": null,
+  "flat": "poly_haxe_Kernel.hx"
+ },
+ {
+  "slug": "html",
+  "name": "HTML (+ canvas)",
+  "file": "kernel.html",
+  "run": null,
+  "flat": "poly_html_kernel.html"
+ },
+ {
+  "slug": "idris",
+  "name": "Idris 2",
+  "file": "Kernel.idr",
+  "run": null,
+  "flat": "poly_idris_Kernel.idr"
+ },
+ {
+  "slug": "io",
+  "name": "Io",
+  "file": "kernel.io",
+  "run": null,
+  "flat": "poly_io_kernel.io"
+ },
+ {
+  "slug": "j",
+  "name": "J",
+  "file": "kernel.ijs",
+  "run": null,
+  "flat": "poly_j_kernel.ijs"
+ },
+ {
+  "slug": "java",
+  "name": "Java",
+  "file": "Kernel.java",
+  "run": "java {f}",
+  "flat": "poly_java_Kernel.java"
+ },
+ {
+  "slug": "javascript",
+  "name": "JavaScript (Node.js)",
+  "file": "kernel.js",
+  "run": "node {f}",
+  "flat": "poly_javascript_kernel.js"
+ },
+ {
+  "slug": "julia",
+  "name": "Julia",
+  "file": "kernel.jl",
+  "run": null,
+  "flat": "poly_julia_kernel.jl"
+ },
+ {
+  "slug": "kotlin",
+  "name": "Kotlin",
+  "file": "kernel.kt",
+  "run": null,
+  "flat": "poly_kotlin_kernel.kt"
+ },
+ {
+  "slug": "labview",
+  "name": "LabVIEW (graphical G language)",
+  "file": "kernel.md",
+  "run": null,
+  "flat": "poly_labview_kernel.md"
+ },
+ {
+  "slug": "ladderlogic",
+  "name": "Ladder Logic (IEC 61131-3, Structured Text view)",
+  "file": "kernel.st",
+  "run": null,
+  "flat": "poly_ladderlogic_kernel.st"
+ },
+ {
+  "slug": "lean",
+  "name": "Lean 4",
+  "file": "Kernel.lean",
+  "run": null,
+  "flat": "poly_lean_Kernel.lean"
+ },
+ {
+  "slug": "lisp",
+  "name": "Lisp (Scheme-flavoured / generic)",
+  "file": "kernel.lsp",
+  "run": null,
+  "flat": "poly_lisp_kernel.lsp"
+ },
+ {
+  "slug": "logo",
+  "name": "Logo (UCBLogo)",
+  "file": "kernel.lg",
+  "run": null,
+  "flat": "poly_logo_kernel.lg"
+ },
+ {
+  "slug": "lua",
+  "name": "Lua",
+  "file": "kernel.lua",
+  "run": null,
+  "flat": "poly_lua_kernel.lua"
+ },
+ {
+  "slug": "matlab",
+  "name": "MATLAB",
+  "file": "kernel.m",
+  "run": null,
+  "flat": "poly_matlab_kernel.m"
+ },
+ {
+  "slug": "mercury",
+  "name": "Mercury",
+  "file": "kernel.m.mercury",
+  "run": null,
+  "flat": "poly_mercury_kernel.m.mercury"
+ },
+ {
+  "slug": "modula2",
+  "name": "Modula-2",
+  "file": "Kernel.mod",
+  "run": null,
+  "flat": "poly_modula2_Kernel.mod"
+ },
+ {
+  "slug": "mojo",
+  "name": "Mojo",
+  "file": "kernel.mojo",
+  "run": null,
+  "flat": "poly_mojo_kernel.mojo"
+ },
+ {
+  "slug": "nim",
+  "name": "Nim",
+  "file": "kernel.nim",
+  "run": null,
+  "flat": "poly_nim_kernel.nim"
+ },
+ {
+  "slug": "nix",
+  "name": "Nix",
+  "file": "kernel.nix",
+  "run": null,
+  "flat": "poly_nix_kernel.nix"
+ },
+ {
+  "slug": "objectivec",
+  "name": "Objective-C",
+  "file": "kernel.m",
+  "run": null,
+  "flat": "poly_objectivec_kernel.m"
+ },
+ {
+  "slug": "ocaml",
+  "name": "OCaml",
+  "file": "kernel.ml",
+  "run": null,
+  "flat": "poly_ocaml_kernel.ml"
+ },
+ {
+  "slug": "octave",
+  "name": "Octave",
+  "file": "kernel.m.octave",
+  "run": null,
+  "flat": "poly_octave_kernel.m.octave"
+ },
+ {
+  "slug": "odin",
+  "name": "Odin",
+  "file": "kernel.odin",
+  "run": null,
+  "flat": "poly_odin_kernel.odin"
+ },
+ {
+  "slug": "opencl",
+  "name": "OpenCL",
+  "file": "kernel.cl",
+  "run": null,
+  "flat": "poly_opencl_kernel.cl"
+ },
+ {
+  "slug": "pascal",
+  "name": "Pascal (Free Pascal)",
+  "file": "kernel.pas",
+  "run": null,
+  "flat": "poly_pascal_kernel.pas"
+ },
+ {
+  "slug": "perl",
+  "name": "Perl",
+  "file": "kernel.pl",
+  "run": "perl {f}",
+  "flat": "poly_perl_kernel.pl"
+ },
+ {
+  "slug": "php",
+  "name": "PHP",
+  "file": "kernel.php",
+  "run": null,
+  "flat": "poly_php_kernel.php"
+ },
+ {
+  "slug": "plsql",
+  "name": "PL/SQL (Oracle)",
+  "file": "kernel.sql.plsql",
+  "run": null,
+  "flat": "poly_plsql_kernel.sql.plsql"
+ },
+ {
+  "slug": "postscript",
+  "name": "PostScript",
+  "file": "kernel.ps",
+  "run": null,
+  "flat": "poly_postscript_kernel.ps"
+ },
+ {
+  "slug": "powershell",
+  "name": "PowerShell",
+  "file": "kernel.ps1",
+  "run": null,
+  "flat": "poly_powershell_kernel.ps1"
+ },
+ {
+  "slug": "processing",
+  "name": "Processing (Java mode, 3D renderer)",
+  "file": "kernel.pde",
+  "run": null,
+  "flat": "poly_processing_kernel.pde"
+ },
+ {
+  "slug": "prolog",
+  "name": "Prolog (SWI-Prolog)",
+  "file": "kernel.pl.prolog",
+  "run": null,
+  "flat": "poly_prolog_kernel.pl.prolog"
+ },
+ {
+  "slug": "purescript",
+  "name": "PureScript",
+  "file": "Kernel.purs",
+  "run": null,
+  "flat": "poly_purescript_Kernel.purs"
+ },
+ {
+  "slug": "python",
+  "name": "Python",
+  "file": "kernel.py",
+  "run": "python3 {f}",
+  "flat": "poly_python_kernel.py"
+ },
+ {
+  "slug": "qsharp",
+  "name": "Q# (Microsoft Quantum, classical part)",
+  "file": "Kernel.qs",
+  "run": null,
+  "flat": "poly_qsharp_Kernel.qs"
+ },
+ {
+  "slug": "r",
+  "name": "R",
+  "file": "kernel.R",
+  "run": null,
+  "flat": "poly_r_kernel.R"
+ },
+ {
+  "slug": "racket",
+  "name": "Racket",
+  "file": "kernel.rkt",
+  "run": null,
+  "flat": "poly_racket_kernel.rkt"
+ },
+ {
+  "slug": "raku",
+  "name": "Raku",
+  "file": "kernel.raku",
+  "run": null,
+  "flat": "poly_raku_kernel.raku"
+ },
+ {
+  "slug": "reason",
+  "name": "Reason (ReasonML / OCaml syntax)",
+  "file": "kernel.re",
+  "run": null,
+  "flat": "poly_reason_kernel.re"
+ },
+ {
+  "slug": "rexx",
+  "name": "REXX (Regina)",
+  "file": "kernel.rexx",
+  "run": null,
+  "flat": "poly_rexx_kernel.rexx"
+ },
+ {
+  "slug": "ruby",
+  "name": "Ruby",
+  "file": "kernel.rb",
+  "run": null,
+  "flat": "poly_ruby_kernel.rb"
+ },
+ {
+  "slug": "rust",
+  "name": "Rust",
+  "file": "kernel.rs",
+  "run": null,
+  "flat": "poly_rust_kernel.rs"
+ },
+ {
+  "slug": "sas",
+  "name": "SAS",
+  "file": "kernel.sas",
+  "run": null,
+  "flat": "poly_sas_kernel.sas"
+ },
+ {
+  "slug": "scala",
+  "name": "Scala 3",
+  "file": "Kernel.scala",
+  "run": null,
+  "flat": "poly_scala_Kernel.scala"
+ },
+ {
+  "slug": "scheme",
+  "name": "Scheme (R7RS)",
+  "file": "kernel.scm",
+  "run": null,
+  "flat": "poly_scheme_kernel.scm"
+ },
+ {
+  "slug": "scratch",
+  "name": "Scratch (block language)",
+  "file": "kernel.md",
+  "run": null,
+  "flat": "poly_scratch_kernel.md"
+ },
+ {
+  "slug": "sed",
+  "name": "Sed (formatter, not a calculator)",
+  "file": "kernel.sed",
+  "run": "sed -E -f {f} /tmp/ref_kernel.csv",
+  "flat": "poly_sed_kernel.sed"
+ },
+ {
+  "slug": "smalltalk",
+  "name": "Smalltalk (Pharo / GNU Smalltalk)",
+  "file": "kernel.st.smalltalk",
+  "run": null,
+  "flat": "poly_smalltalk_kernel.st.smalltalk"
+ },
+ {
+  "slug": "solidity",
+  "name": "Solidity (fixed-point, 1e6)",
+  "file": "Kernel.sol",
+  "run": null,
+  "flat": "poly_solidity_Kernel.sol"
+ },
+ {
+  "slug": "sql",
+  "name": "SQL (SQLite recursive CTE)",
+  "file": "kernel.sql",
+  "run": "python3 -c \"import sqlite3,sys;[print(r[0]) for r in sqlite3.connect(':memory:').execute(open(sys.argv[1]).read())]\" {f}",
+  "flat": "poly_sql_kernel.sql"
+ },
+ {
+  "slug": "standardml",
+  "name": "Standard ML",
+  "file": "kernel.sml",
+  "run": null,
+  "flat": "poly_standardml_kernel.sml"
+ },
+ {
+  "slug": "swift",
+  "name": "Swift",
+  "file": "kernel.swift",
+  "run": null,
+  "flat": "poly_swift_kernel.swift"
+ },
+ {
+  "slug": "tcl",
+  "name": "Tcl",
+  "file": "kernel.tcl",
+  "run": null,
+  "flat": "poly_tcl_kernel.tcl"
+ },
+ {
+  "slug": "latex",
+  "name": "TeX / LaTeX (typesetting, pgfmath)",
+  "file": "kernel.tex",
+  "run": "mkdir -p /tmp/tex && cp {f} /tmp/tex/ && cd /tmp/tex && pdflatex -interaction=batchmode kernel.tex >/dev/null 2>&1; cat /tmp/tex/kernel_out.csv",
+  "flat": "poly_latex_kernel.tex"
+ },
+ {
+  "slug": "typescript",
+  "name": "TypeScript",
+  "file": "kernel.ts",
+  "run": "mkdir -p /tmp/ts_out && tsc {f} --outDir /tmp/ts_out --target es2020 --lib es2020,dom >/dev/null; node /tmp/ts_out/kernel.js",
+  "flat": "poly_typescript_kernel.ts"
+ },
+ {
+  "slug": "vala",
+  "name": "Vala",
+  "file": "kernel.vala",
+  "run": null,
+  "flat": "poly_vala_kernel.vala"
+ },
+ {
+  "slug": "vba",
+  "name": "VBA (Excel / Word macro)",
+  "file": "kernel.bas.vba",
+  "run": null,
+  "flat": "poly_vba_kernel.bas.vba"
+ },
+ {
+  "slug": "vbscript",
+  "name": "VBScript",
+  "file": "kernel.vbs",
+  "run": null,
+  "flat": "poly_vbscript_kernel.vbs"
+ },
+ {
+  "slug": "verilog",
+  "name": "Verilog (HDL, simulation)",
+  "file": "kernel.v",
+  "run": null,
+  "flat": "poly_verilog_kernel.v"
+ },
+ {
+  "slug": "vhdl",
+  "name": "VHDL (HDL, simulation)",
+  "file": "kernel.vhd",
+  "run": null,
+  "flat": "poly_vhdl_kernel.vhd"
+ },
+ {
+  "slug": "vbnet",
+  "name": "Visual Basic .NET",
+  "file": "Kernel.vb",
+  "run": null,
+  "flat": "poly_vbnet_Kernel.vb"
+ },
+ {
+  "slug": "vyper",
+  "name": "Vyper (fixed-point, 1e6)",
+  "file": "kernel.vy",
+  "run": null,
+  "flat": "poly_vyper_kernel.vy"
+ },
+ {
+  "slug": "webassembly",
+  "name": "WebAssembly (WAT)",
+  "file": "kernel.wat",
+  "run": null,
+  "flat": "poly_webassembly_kernel.wat"
+ },
+ {
+  "slug": "wolfram",
+  "name": "Wolfram Language",
+  "file": "kernel.wl",
+  "run": null,
+  "flat": "poly_wolfram_kernel.wl"
+ },
+ {
+  "slug": "zig",
+  "name": "Zig",
+  "file": "kernel.zig",
+  "run": null,
+  "flat": "poly_zig_kernel.zig"
+ }
+]
